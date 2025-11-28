@@ -15,8 +15,14 @@ function App() {
           </div>
         </nav>
       </header>
-      <div className="container pt-3">
-        <button type="button" className="btn btn-outline-primary">Primary</button>
+      <div className="container pt-3 ">
+        {languages.map((lenguage, index) => (
+
+          <button key={index} type="button" className="btn btn-outline-primary mx-3">{lenguage.title}</button>
+        ))}
+
+
+
       </div>
 
     </>
